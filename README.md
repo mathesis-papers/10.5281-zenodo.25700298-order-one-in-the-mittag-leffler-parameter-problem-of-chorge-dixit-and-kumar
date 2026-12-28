@@ -5,13 +5,15 @@
 We answer the question of Chorge, Dixit and Kumar (arXiv:2612.05967v1, §10(2), p. 34) by bounding translates of reciprocal gamma to show that b ↦ E_{2,b}(z) has order one and infinite type for every fixed complex z. For Re a > 0 we find the sharp leading constant in the maximum modulus of E_{a,b}(z) − 1/Γ(b). We determine its first logarithmic correction and deduce a growth law for the Taylor coefficients.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25700299](https://doi.org/10.5281/zenodo.25700299)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25700298](https://doi.org/10.5281/zenodo.25700298)
 - License: CC-BY-4.0
 - Version: 4
 - Mathesis record: [chorge-dixit-kumar-2026-mittag-leffler-parameter-order](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chorge-dixit-kumar-2026-mittag-leffler-parameter-order?version=4)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar. Mathesis, version 4. https://mathesis-omega-research.apps.chrono-ai.fun/papers/chorge-dixit-kumar-2026-mittag-leffler-parameter-order?version=4
+Haobo Ma, Wenlin Zhang (2026). Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar. Mathesis, version 4. https://doi.org/10.5281/zenodo.25700299
 
 ## Statement progress
 
