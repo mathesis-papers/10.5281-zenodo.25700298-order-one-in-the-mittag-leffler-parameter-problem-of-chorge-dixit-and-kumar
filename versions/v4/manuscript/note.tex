@@ -1,0 +1,277 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Maximum modulus in the second parameter; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{21 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the question of Chorge, Dixit and Kumar (arXiv:2612.05967v1,
+\S10(2), p.~34) by bounding translates of reciprocal gamma to show that
+$b\mapsto E_{2,b}(z)$ has order one and infinite type for every fixed
+complex $z$. For $\Re a>0$ we find the sharp leading constant in the maximum modulus
+of $E_{a,b}(z)-1/\Gamma(b)$. We determine its first logarithmic
+correction and deduce a growth law for the Taylor coefficients.
+\end{abstract}
+
+\section{The question and the comparison}
+Chorge, Dixit and Kumar \cite[p.~34, \S10(2)]{cdk} pose the following problem.
+\begin{quote}
+``For a fixed $z$, now that the Taylor coefficients $a_n(z)$ of the
+entire function $E_{2,b}(z)$ in variable $b$ are explicitly known
+(see (1.22)), it would be nice to find its order.''
+\end{quote}
+The order is one and the type is infinite for every complex $z$.
+The coefficients in \cite[p.~6, Theorem~1.5, (1.22)]{cdk} describe
+the expansion at $b=1$ for $z>0$. We work directly with the series
+\cite[p.~6, (1.21)]{cdk} to control cancellation where its first term
+is largest. At $z=0$ the answer is the classical growth of reciprocal
+gamma, as recalled by Bornemann \cite[p.~44, \S10.4]{born}, who cites
+Levin \cite[p.~27]{levin}. For general $z$, Rogosin, Giraldi and
+Mainardi \cite[p.~5, Proposition~2.2]{rgm} established analyticity
+in $b$. The comparison below quantifies the effect of all the shifts.
+
+\begin{theorem}\label{thm:main}
+Fix $a=\sigma+i\tau$ with $\sigma=\Re a>0$, $\tau=\Im a$ and $R>0$.
+Let $G(b)=1/\Gamma(b)$, continued by zero at the nonpositive integers,
+and $M_f(r)=\max_{|b|\le r}|f(b)|$. For each $z\in\mathbb C$ the series
+$F(b)=E_{a,b}(z)=\sum_{n\ge0}z^nG(b+na)$ defines an entire function of $b$.
+Uniformly for $|z|\le R$, as $r\to\infty$,
+\begin{equation}\label{eq:comparison}
+ \frac{r^\sigma M_{F-G}(r)}{M_G(r)}
+ = |z|e^{\pi|\tau|}\left(1-\frac{\pi|\tau|}{\log r}
+ +O_{a,R}((\log r)^{-2})\right),\quad
+ \frac{M_F(r)}{M_G(r)}=1+O_{a,R}(r^{-\sigma}).
+\end{equation}
+In particular,
+\[
+ \log M_F(r)=r\log r-r+O_{a,R}(r/\log r),\qquad
+ \lim_{r\to\infty}\frac{\log\log M_F(r)}{\log r}=1,\quad
+ \lim_{r\to\infty}\frac{\log M_F(r)}r=+\infty.
+\]
+\end{theorem}
+
+\section{Growth of reciprocal gamma}
+For $w\ne0$ put $B(w)=\Re(w-w\operatorname{Log} w)$, taking the
+principal argument, and put $B(0)=0$. The two boundary values of $B$
+agree on the negative real axis. We use the bound of
+Johansson \cite[p.~27, Theorem~5.1, (68)]{joh}, who gives $C=1$,
+\begin{equation}\label{eq:global}
+ |G(w)|\le C |w|^{1/2} e^{B(w)} \qquad(w\in\mathbb C).
+\end{equation}
+We give a proof with an unspecified absolute constant, which suffices here.
+For large $|w|$ in the closed right half-plane the bound follows from
+Stirling's formula \cite[(5.11.1)]{dlmf}. In the closed left half-plane
+use reflection and the recurrence \cite[(5.5.3), (5.5.1)]{dlmf} to write
+$G(w)=\Gamma(1-w)\sin(\pi w)/\pi$. There Stirling's formula at $-w$ gives
+\[
+ |\Gamma(1-w)|=\sqrt{2\pi}|w|^{1/2}
+ \exp\!\big(\Re(w-w\operatorname{Log}(-w))\big)(1+O(|w|^{-1})).
+\]
+Adding $\pi|\Im w|$ to the exponent gives $B(w)$, and
+$|\sin(\pi w)|\le e^{\pi|\Im w|}$. This proves \eqref{eq:global}
+at infinity. Continuity and $G(w)=wG(w+1)$ cover bounded $w$.
+In the left half-plane, uniformly for $|\Im w|\ge\sqrt{|w|}/2$ as $|w|\to\infty$,
+\[
+ |G(w)|=(1+O(|w|^{-1}))\,|w|^{1/2}e^{B(w)}/\sqrt{2\pi},
+\]
+since $2|\sin(\pi w)|e^{-\pi|\Im w|}=1+O(e^{-2\pi|\Im w|})$.
+
+Let $L=\log r>1$ and $H(r)=\max_{|w|=r} B(w)$. By conjugation it
+suffices to set $w=r e^{i(\pi-t)}$, $0\le t\le\pi$. Then
+\[
+ B(w)/r=(L-1)\cos t+(\pi-t)\sin t.
+\]
+The derivative is $(\pi-t)\cos t-L\sin t$, so the unique maximum
+occurs at $t_r\in(0,\pi/2)$ with $L\tan t_r=\pi-t_r$.
+Hence $t_r\sim\pi/L$ and $r\sin t_r\to\infty$.
+Set $D(r)=\sqrt{r/(2\pi)}\,e^{H(r)}$. Expanding the tangent gives
+$t_r=\pi/L+O(L^{-2})$. We obtain
+\begin{equation}\label{eq:height}
+ H(r)=r(L-1)+\frac{\pi^2 r}{2L}+O(r/L^2),\qquad M_G(r)=D(r)(1+O(1/r)).
+\end{equation}
+Indeed, substitution gives $H/r=L-1+\pi t_r-Lt_r^2/2+O(L^{-2})$.
+At $t_r$ the uniform equivalent gives $|G(w)|=D(r)(1+O(1/r))$.
+On the right semicircle $B\le\pi r/2$. On the left with $|\Im w|\le\sqrt r$,
+$B\le r(L-1)+\pi\sqrt r$. Both parts contribute $o(D/r)$ by
+\eqref{eq:global}. On the remaining arcs use the same uniform equivalent.
+The maximum modulus principle passes from the circle to the disk.
+
+\section{The shifted terms}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Take $|b|=r$ and an integer $n\ge1$. Along the segment from $b$ to
+$b+na$, differentiation gives
+\[
+ \frac{d}{ds} B(b+sa)=-\sigma\log|b+sa|+\tau\arg(b+sa).
+\]
+We can integrate across the cut by continuity, splitting at the crossing.
+On a segment in the real axis $\tau=0$ and the same formula holds away
+from zero. At zero the logarithmic singularity is integrable.
+
+We claim that
+\begin{equation}\label{eq:average}
+ \int_0^n \log |b+sa|\,ds \ge n\log r-C_0 n
+\end{equation}
+with an absolute constant $C_0$. If $n|a|\le r/2$, use $|b+sa|\ge r/2$.
+Otherwise put $u=-\Re(b/a)$. Since $|b+sa|\ge |a|\,|s-u|$, it suffices
+to observe that
+\[
+ \int_0^n\log|s-u|\,ds\ge n\log(n/2)-n .
+\]
+Indeed, projecting $u$ onto $[0,n]$ can only decrease the integral.
+There it equals $u\log u+(n-u)\log(n-u)-n$ with $0\log0=0$, minimized
+at $u=n/2$ by convexity. Now $n|a|>r/2$ gives \eqref{eq:average}
+with $C_0=1+\log 4$.
+
+Using $|\arg w|\le\pi$ in the integrated derivative yields
+\[
+ B(b+na)\le H(r)-n\sigma\log r+n(\sigma C_0+\pi|\tau|).
+\]
+By \eqref{eq:global} and \eqref{eq:height}, for all sufficiently large
+$r$ and all $n\ge1$,
+\[
+ |G(b+na)|\le C_1 M_G(r)\sqrt{1+n|a|/r}
+ \left(\frac{\exp(\sigma C_0+\pi|\tau|)}{r^\sigma}\right)^n .
+\]
+The maximum modulus principle extends this bound to $|b|\le r$.
+Multiplying by $|z|^n$ and taking $r\ge1$ large enough that
+$q=R\exp(\sigma C_0+\pi|\tau|)r^{-\sigma}\le1/2$, we can sum the
+majorants since $\sum_{n\ge1}\sqrt{1+n|a|}\,q^n=O_a(q)$.
+Such disks exhaust the plane, so the series defines an entire function.
+The tail from $n=2$ is $O_{a,R}(q^2 M_G(r))$ by the same argument.
+
+For the first translate we retain the angle in the derivative.
+As in \S2, write $b=r e^{\pm i(\pi-t)}$. On $0\le t\le\pi/3$,
+the second derivative of $B(b)/r$ is
+$-(L+1)\cos t-(\pi-t)\sin t\le-L/2$. Hence
+\[
+ B(b)\le H(r)-\tfrac14 rL(t-t_r)^2 .
+\]
+Outside this interval $B(b)\le r((L-1)/2+\pi)$.
+Everywhere on the circle,
+$B(b+a)\le B(b)-\sigma L+\pi|\tau|+O_a(1/r)$ since
+$\log|b+sa|=L+O_a(1/r)$ for $0\le s\le1$.
+Thus \eqref{eq:global} makes the arcs $|t-t_r|>t_r/2$ negligible
+even on the scale $r^{-\sigma-1}D(r)$, as the loss in $B$ is at
+least a positive constant times $r/L$.
+
+On the remaining arcs $b+sa$ stays in the left half-plane with
+$|\Im(b+sa)|\gg r/L$ and its argument differs from $\arg b$ by
+$O_a(1/r)$. Integration gives
+\[
+ B(b+a)=B(b)-\sigma L\pm\tau(\pi-t)+O_a(1/r).
+\]
+The exponent is at most $H(r)-\sigma L+|\tau|(\pi-t_r)+O_a(1/r)$,
+since $|\tau|\,|t-t_r|-rL(t-t_r)^2/4\le\tau^2/(rL)$.
+At $t=t_r$ choose the sign giving $+|\tau|$. This attains the
+bound up to $O_a(1/r)$. Using the estimate from \S2 and
+$|b+a|/r=1+O_a(1/r)$, we get
+\[
+ \frac{r^\sigma\max_{|b|\le r}|G(b+a)|}{M_G(r)}
+ =e^{|\tau|(\pi-t_r)}(1+O_a(1/r)).
+\]
+The triangle inequality in both directions and the tail estimate
+therefore give
+\[
+ \frac{r^\sigma M_{F-G}(r)}{M_G(r)}
+ =|z|\left(e^{|\tau|(\pi-t_r)}+O_{a,R}(r^{-1}+r^{-\sigma})\right).
+\]
+Here the tail contains a factor $|z|^2$, by using $|z|$ in place of
+$R$ in $q$. Expanding $t_r$ gives the first formula in
+\eqref{eq:comparison}, and $|M_F-M_G|\le M_{F-G}$ gives the second.
+Now apply \eqref{eq:height}.
+\end{proof}
+
+\section{Taylor coefficients}
+\begin{corollary}
+For any fixed $z,c\in\mathbb C$ and $\Re a>0$, write
+$E_{a,c+h}(z)=\sum_{n\ge0}d_n h^n/n!$. Then
+$\limsup_{n\to\infty}|d_n|^{1/n}/\log n=1$.
+For $a=2,c=1$ and $z>0$, these are the coefficients
+$d_n=a_n(z)$ of \cite[p.~6, (1.22)]{cdk}.
+\end{corollary}
+\begin{proof}
+Put $F(b)=E_{a,b}(z)$. Its maximum modulus $N(r)$ on $|b-c|\le r$ lies between $M_F(r-|c|)$ and
+$M_F(r+|c|)$ for large $r$, so $\log N(r)\sim r\log r$.
+This is the $V(r)=r\log r$ case of the classical coefficient theorem for proximate order (Levin \cite[p.~42]{levin}, as stated by Alzugaray \cite[p.~6]{alzugaray}). We include a direct proof.
+Cauchy's bound $|d_n|\le n!N(r)/r^n$ with $r=n/\log n$ and Stirling's
+formula give the upper limit at most one, since $N(n/\log n)^{1/n}\to e$
+and $(n!)^{1/n}\sim n/e$.
+If $|d_n|^{1/n}\le u\log n$ eventually for some $0<u<1$, choose
+$1<\beta<1/u$. Up to $n\le r^\beta$ the series in absolute value
+is bounded by a fixed polynomial in $r$ plus $\exp(u\beta r\log r)$.
+Above this cutoff, $n!\ge(n/e)^n$ and the decrease of $(\log n)/n$
+bound the terms by $(eu\beta r^{1-\beta}\log r)^n$. The tail is $o(1)$,
+contradicting the growth of $N$.
+\end{proof}
+
+\paragraph{Formal statements.}
+For $a=2$ and every complex $z$, the
+\href{https://github.com/the-omega-institute/trureturing/blob/267d35eeeb8c68edb84e56d9855b87106317b93d/D5/S3/Analytic/Asymptotics/MittagLefflerParameterGrowth.lean}{main theorem in the Lean file}
+proves entireness in $b$, attainment of the disk maximum for $r\ge0$
+and both limits in Theorem~\ref{thm:main}. The order quotient uses
+$\max(e,M_F(r))$, equal to $M_F(r)$ for large $r$ by the type limit.
+The disk comparisons, logarithmic asymptotics, extension to $\Re a>0$
+and coefficient law have written proofs here.
+This result was found with trureturing, the authors' AI orchestration system; its Codex agents wrote the proof and the Lean formalization, and the note is deposited only after an independent review passes it.
+
+\begin{thebibliography}{9}
+\bibitem{cdk}
+S.~Chorge, A.~Dixit and G.~Kumar,
+\emph{An inversion formula for the Lambert series of $\log^k(n)$,
+a mean-value theorem, and the Mittag-Leffler function $E_{2,b}(z)$},
+\href{https://arxiv.org/pdf/2612.05967v1}{arXiv:2612.05967v1} (2026).
+
+\bibitem{born}
+F.~Bornemann, \emph{Accuracy and stability of computing high-order
+derivatives of analytic functions by Cauchy integrals},
+\href{https://arxiv.org/pdf/0910.1841v4}{arXiv:0910.1841v4} (2010).
+
+\bibitem{levin}
+B.~Ya.~Levin, \emph{Distribution of Zeros of Entire Functions},
+revised edition, Translations of Mathematical Monographs, vol.~5,
+American Mathematical Society, 1980.
+
+\bibitem{joh}
+F.~Johansson, \emph{Arbitrary-precision computation of the gamma function},
+\href{https://arxiv.org/pdf/2109.08392v1}{arXiv:2109.08392v1} (2021).
+
+\bibitem{rgm}
+S.~V.~Rogosin, F.~Giraldi and F.~Mainardi,
+\emph{On differentiation with respect to parameters of the functions
+of the Mittag-Leffler type},
+Integral Transforms Spec. Funct. \textbf{36} (2025), 400--412.
+\href{https://doi.org/10.1080/10652469.2024.2428850}{doi:10.1080/10652469.2024.2428850}.
+The locator refers to \href{https://arxiv.org/pdf/2408.05225v1}{arXiv:2408.05225v1}.
+
+\bibitem{dlmf}
+NIST Digital Library of Mathematical Functions, version 1.2.9 (15 December 2026),
+\href{https://dlmf.nist.gov/5.5}{\S5.5, Functional Relations} and
+\href{https://dlmf.nist.gov/5.11}{\S5.11, Asymptotic Expansions}.
+
+\bibitem{alzugaray} M.~T.~Alzugaray, \emph{On the proximate order of growth of generating functions of Pólya frequency sequences}, \href{https://arxiv.org/pdf/math/0210429v1}{arXiv:math/0210429v1} (2002).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

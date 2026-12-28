@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25700298-order-one-in-the-mittag-leffler-parameter-problem-of-chorge-dixit-and-kumar/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25700298-order-one-in-the-mittag-leffler-parameter-problem-of-chorge-dixit-and-kumar/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25700298-order-one-in-the-mittag-leffler-parameter-problem-of-chorge-dixit-and-kumar",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25700298-order-one-in-the-mittag-leffler-parameter-problem-of-chorge-dixit-and-kumar/",
+  "slides": [],
+  "version": 4,
+  "visualizations": [],
+  "work": "chorge-dixit-kumar-2026-mittag-leffler-parameter-order"
+}
